@@ -1,9 +1,9 @@
 # This document was automatically generated
 # using data from http://course.inf.ed.ac.uk
 #
-# Last update: Unknown (assuming now: 2026-11-13 00:00:09.122764)
+# Last update: Unknown (assuming now: 2026-11-14 00:14:32.065845)
 
-last_update: '2026-11-13T00:00:09.122764'
+last_update: '2026-11-14T00:14:32.065845'
 list:
   acp:
     acronym: ACP
@@ -786,6 +786,23 @@ list:
     euclid_url_shadow: null
     level: 8
     name: Informatics 1 - Cognitive Science
+    year: '1'
+  inf1-crisp:
+    acronym: INF1-CRISP
+    course_url: https://course.inf.ed.ac.uk/inf1-crisp
+    credits: 20
+    cw_exam_ratio:
+    - 100
+    - 0
+    delivery: SEM1
+    delivery_ordinal: 1
+    diet: None
+    euclid_code: INFR07003
+    euclid_code_shadow: null
+    euclid_url: http://www.drps.ed.ac.uk/26-27/dpt/cxinfr07003.htm
+    euclid_url_shadow: null
+    level: 7
+    name: Informatics 1 - Critical Skills and Practice
     year: '1'
   inf1-fc:
     acronym: INF1-FC
